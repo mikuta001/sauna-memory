@@ -81,7 +81,7 @@ export default function VisitForm({
 
         <div className="space-y-3">
           {state.message && <p role="alert" className="text-sm text-red-600">{state.message}</p>} 
-          <button type="submit" disabled={pending} className="min-h-12 w-full rounded-lg bg-[var(--black)] text-sm font-bold text-white hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-wait disabled:opacity-40">
+          <button type="submit" disabled={pending} className="min-h-12 w-full rounded-lg bg-[var(--black)] text-base font-bold text-white hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-wait disabled:opacity-40">
             {pending ? pendingLabel : submitLabel}
           </button>
         </div>
