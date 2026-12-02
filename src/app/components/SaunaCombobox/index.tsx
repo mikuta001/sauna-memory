@@ -77,7 +77,7 @@ const SaunaCombobox = ({
               displayValue={(option: SaunaOption | null) => option?.name ?? ""}
               onChange={handleInputChange}
               placeholder="サウナ施設を選択"
-              className="w-full rounded-md border border-neutral-300 bg-white px-3 py-2 pr-20 text-sm text-[var(--black)] outline-none transition-colors placeholder:text-neutral-400 focus:border-neutral-500"
+              className="w-full rounded-md border border-neutral-300 bg-white px-3 py-2 pr-20 text-base text-[var(--black)] outline-none transition-colors placeholder:text-neutral-400 focus:border-neutral-500"
             />
             {selectedOption !== null && (
               <button
