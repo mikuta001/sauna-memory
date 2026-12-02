@@ -34,7 +34,7 @@ const Input = ({
         aria-invalid={hasError ? true : ariaInvalid}
         aria-describedby={describedBy}
         className={[
-          "w-full rounded-md border bg-white px-3 py-2 text-sm text-[var(--black)] outline-none transition-colors placeholder:text-neutral-400 disabled:cursor-not-allowed disabled:bg-neutral-100",
+          "w-full rounded-md border bg-white px-3 py-2 text-base text-[var(--black)] outline-none transition-colors placeholder:text-neutral-400 disabled:cursor-not-allowed disabled:bg-neutral-100",
           hasError
             ? "border-red-600 focus:border-red-600"
             : "border-neutral-300 focus:border-neutral-500",
